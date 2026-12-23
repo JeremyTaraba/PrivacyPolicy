@@ -50,4 +50,4 @@ We may update this Privacy Policy from time to time. You are advised to review t
 
 ### Contact Us
 If you have any questions or suggestions about this Privacy Policy, please contact us at:  
-**Email:** froggyweatherinfo@gmail.com
+**Email:** hoppyweather@gmail.com
