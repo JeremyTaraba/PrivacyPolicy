@@ -1,46 +1,53 @@
-Privacy Policy  
-----------------
+# Privacy Policy
 
-### Introduction  
-Our privacy policy will help you understand what information we collect at Froggy Weather, how Froggy Weather uses it, and what choices you have.
-Jeremy Taraba built the Froggy Weather app as a free app. This SERVICE is provided by Jeremy Taraba at no cost and is intended for use as is.
-If you choose to use our Service, then you agree to the collection and use of information in  relation with this policy. The Personal Information that we collect are used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.  
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible in our website, unless otherwise  defined in this Privacy Policy.
+**Last updated:** December 23, 2026
 
-### Information Collection and Use  
-For a better experience while using our Service, we may require you to provide us with certain personally identifiable information, including but not limited to users name, email address, gender, location, pictures. The information that we request will be retained by us and used as described in this privacy policy.  
-The app does use third party services that may collect information used to identify you. 
+### Introduction
+This Privacy Policy explains what information Froggy Weather collects, how it is used, and what choices you have.
 
-### Cookies  
-Cookies are files with small amount of data that is commonly used an anonymous unique identifier. These are sent to your browser from the website that you visit and are stored on your devices’s internal memory.  
+Jeremy Taraba built the Froggy Weather app as a free, ad-free app. This Service is provided by Jeremy Taraba at no cost and is intended for use as is. If you choose to use our Service, you agree to the collection and use of information in relation to this policy. We do not sell your personal information, and we will not use or share your information with anyone except as described in this Privacy Policy.
 
-This Services does not uses these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collection information and to improve their services. You have the option  to either accept or refuse these cookies, and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.  
+### Information Collection and Use
+Froggy Weather does not require user accounts and does not ask for your name, email address, gender, or personal photos. Information processed by the app is limited to what is necessary to deliver weather forecasts, maintain app security, and diagnose crashes.
 
-### Location Information  
-Some of the services may use location information transmitted from users' mobile phones. We only use this information within the scope necessary for the designated service.  
+The app uses third-party services that may process limited technical or location data as described below.
 
-### Device Information  
-We collect information from your device in some cases. The information will be utilized for the provision of better service and to prevent fraudulent acts. Additionally, such information will not include that which will identify the individual user.  
+### Location Information
+To display local forecasts, air quality, and weather alerts, Froggy Weather can use either:
+- **Device Location (Optional):** If you grant location permission, the app uses your device's GPS/network location to determine your city and fetch local weather.
+- **Manually Selected Locations:** If you decline location permission or add cities manually, the app uses only the locations you search for or save.
 
-### Service Providers  
-We may employ third-party companies and individuals due to the following reasons:  
-* To facilitate our Service;
-* To provide the Service on our behalf;
-* To perform Service-related services; or
-* To assist us in analyzing how our Service is used.  
+Your saved locations, preferences, and temporary forecast caches are stored locally on your device. When requesting weather data, coordinates are rounded to approximate precision (two decimal places) and transmitted over encrypted HTTPS strictly to retrieve forecasts. We do not permanently store your location history on our servers.
 
-We want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.  
+### Security, Abuse Prevention, and Diagnostics
+To protect our weather infrastructure and keep the app reliable, Froggy Weather processes limited technical and device information:
+- **Cloudflare:** Weather and air-quality requests are routed through Cloudflare's infrastructure to secure API traffic, manage caching, and protect service availability.
+- **Firebase App Check & Google Play Integrity:** The app uses Firebase App Check with Google Play Integrity to verify that requests originate from an authentic copy of the app and to prevent unauthorized abuse. This involves processing app integrity attestation tokens and basic device/app metadata (such as app version, package name, and device integrity status) strictly for security and fraud prevention.
+- **Firebase Crashlytics:** Release versions of the app use Firebase Crashlytics to collect anonymized crash logs and device diagnostics (such as device model, OS version, and stack traces) to identify and fix bugs.
 
-### Security  
-We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over  the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.  
+### Third-Party Service Providers
+Froggy Weather relies on the following third-party infrastructure and data providers to deliver the Service:
+- **Weather Data Providers:** Open-Meteo, the National Weather Service (NWS), and MET Norway (depending on your region and selected settings).
+- **Infrastructure, Security, and Diagnostics:** Cloudflare, Google Play Services / Google Play Integrity, Firebase App Check, and Firebase Crashlytics.
 
-### Children’s Privacy  
-This Services do not address anyone under the age of 13. We do not knowingly collect personal identifiable information from children under 13. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you  are  a  parent  or  guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do necessary actions.  
+These providers process information only as needed to perform their respective functions (such as returning weather forecasts, verifying app integrity, or reporting crashes) and operate under their own privacy policies.
 
-### Changes to This Privacy Policy  
-We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately, after they are posted on this page.  
+### Cookies
+Froggy Weather does not use browser cookies directly. Third-party infrastructure or libraries used to deliver network requests may use standard technical identifiers or security tokens to protect against abuse and maintain service reliability.
 
-### Contact Us  
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us.  
-Contact Information:  
-Email: froggyweatherinfo@gmail.com 
+### Data Retention and Choices
+- **Location Access:** You can revoke location permissions at any time through your Android device settings and continue using the app by manually selecting cities.
+- **Local Data:** Clearing the app's storage or uninstalling Froggy Weather removes all locally stored saved locations, settings, and cached weather data from your device.
+
+### Security
+We value your trust and use encrypted HTTPS connections and commercially acceptable safeguards to protect data in transit. However, no method of transmission over the internet or electronic storage is 100% secure, and we cannot guarantee absolute security.
+
+### Children’s Privacy
+This Service is not directed to anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. If you are a parent or guardian and believe your child has provided personal information through the Service, please contact us so we can take appropriate action.
+
+### Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. You are advised to review this page periodically for any changes. Any updates will be posted on this page and are effective immediately upon posting.
+
+### Contact Us
+If you have any questions or suggestions about this Privacy Policy, please contact us at:  
+**Email:** froggyweatherinfo@gmail.com
