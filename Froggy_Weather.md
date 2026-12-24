@@ -27,7 +27,7 @@ To protect our weather infrastructure and keep the app reliable, Froggy Weather 
 
 ### Third-Party Service Providers
 Froggy Weather relies on the following third-party infrastructure and data providers to deliver the Service:
-- **Weather Data Providers:** Open-Meteo, the National Weather Service (NWS), and MET Norway (depending on your region and selected settings).
+- **Weather Data Providers:** Open-Meteo, the National Weather Service (NWS), OpenWeatherMap (city geocoding), and MET Norway (depending on your region and selected settings).
 - **Infrastructure, Security, and Diagnostics:** Cloudflare, Google Play Services / Google Play Integrity, Firebase App Check, and Firebase Crashlytics.
 
 These providers process information only as needed to perform their respective functions (such as returning weather forecasts, verifying app integrity, or reporting crashes) and operate under their own privacy policies.
